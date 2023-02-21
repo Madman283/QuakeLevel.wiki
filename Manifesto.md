@@ -1,1 +1,3 @@
-Example
+Water Temple is a competitive multiplayer fps map created for fast paced and multipath gameplay.
+
+The map is created in Trenchbroom. The map is to covey to the players this is a place of importance. I want to give power to the player to be able to really move around and make their own path in the level, being able to have fights underwater, above water and maneuver around with water. This is to create a fun faced paced experience that is new and refreshing but the feel of classic Quake maps.
