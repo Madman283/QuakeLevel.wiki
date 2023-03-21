@@ -10,6 +10,7 @@ Playtest 2 and 3 comparison:
 
 ![image](https://user-images.githubusercontent.com/93745722/226716844-0b8641da-cc7b-4e21-9475-88e19c03776e.png)
 
+For the next version I would like to add moving platform to make a more chaotic environment where player can jump on platforms and use them to their advantage.
 
 
 
